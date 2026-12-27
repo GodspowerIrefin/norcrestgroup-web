@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Reveal from "@/components/Reveal";
-import PageHeader from "@/components/PageHeader";
 import NaicsGrid from "@/components/NaicsGrid";
 import { site } from "@/lib/site";
 
@@ -13,18 +12,15 @@ export const metadata: Metadata = {
 export default function CapabilitiesPage() {
   return (
     <>
-      <PageHeader
-        eyebrow="Capabilities"
-        title="IT, infrastructure and professional services"
-        intro="Our core capabilities, the ways to contract or team with us, and our NAICS codes."
-      />
+      {/* dark strip behind the fixed nav, whose light text needs a dark background */}
+      <div className="h-[73px]" />
 
       <section className="sec-light py-15">
         <div className="mx-auto max-w-[88rem] px-6 lg:px-12">
           <Reveal>
-            <h2 className="font-head text-4xl leading-[1.08] tracking-[-0.02em] md:text-5xl">
+            <h1 className="font-head text-4xl leading-[1.08] tracking-[-0.02em] md:text-5xl">
               Core capabilities
-            </h2>
+            </h1>
           </Reveal>
           <div className="mt-16">
             {site.services.map((s, i) => (
