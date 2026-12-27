@@ -61,6 +61,41 @@ const GLYPHS: Record<string, ReactNode> = {
       <path d="M5 17h14M4 20h16" />
     </>
   ),
+  network: (
+    <>
+      <rect x="9" y="3" width="6" height="5" />
+      <rect x="2" y="16" width="6" height="5" />
+      <rect x="16" y="16" width="6" height="5" />
+      <path d="M12 8v4M5 16v-4h14v4" />
+    </>
+  ),
+  servers: (
+    <>
+      <rect x="4" y="3" width="16" height="5" />
+      <rect x="4" y="9.5" width="16" height="5" />
+      <rect x="4" y="16" width="16" height="5" />
+      <path d="M7 5.5h1M7 12h1M7 18.5h1M13 5.5h4M13 12h4M13 18.5h4" />
+    </>
+  ),
+  lock: (
+    <>
+      <rect x="4" y="10" width="16" height="11" />
+      <path d="M8 10V4h8v6" />
+      <path d="M12 14v3" />
+    </>
+  ),
+  code: (
+    <>
+      <path d="M7 7l-5 5 5 5M17 7l5 5-5 5" />
+      <path d="M14 4l-4 16" />
+    </>
+  ),
+  schedule: (
+    <>
+      <path d="M3 3v18h18" />
+      <path d="M7 7h7M10 12h7M14 17h6" />
+    </>
+  ),
   check: (
     <>
       <rect x="4" y="4" width="16" height="16" />

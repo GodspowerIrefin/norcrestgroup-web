@@ -1,7 +1,8 @@
 // ---------------------------------------------------------------------------
-// EDIT THIS FILE to put real Norcrest Group details on the site.
-// Everything marked TODO is placeholder text and should be replaced before
-// you send this link to a prospective client or contracting officer
+// Company details and page copy. The header imports this file, so its contents
+// can end up in browser code: do not store UEI, CAGE, or other
+// unapproved details here, even if no page displays them.
+// NAICS codes live in lib/naics.ts.
 // ---------------------------------------------------------------------------
 
 export const site = {
@@ -9,9 +10,11 @@ export const site = {
   shortName: "Norcrest Group",
   domain: "norcrestgroupllc.com",
   url: "https://norcrestgroupllc.com",
-  tagline: "Dependable execution for government and commercial contracts.",
+  eyebrow: "Government & Commercial Contracting",
+  headline: "Information Technology & Professional Services",
   description:
-    "Norcrest Group delivers professional services to government and commercial clients on schedule, on budget, and to specification.",
+    "Norcrest Group LLC provides IT services, infrastructure support, systems integration, and professional services to government agencies, prime contractors, and commercial organizations.",
+  footerTagline: "Information Technology | Infrastructure | Professional Services",
 
   contact: {
     name: "Godspower Irefin",
@@ -21,93 +24,88 @@ export const site = {
     website: "www.norcrestgroupllc.com",
   },
 
-  // Capability statement identifiers. Leave a value as "" to hide that row.
-  registrations: {
-    uei: "MSF2CT9RGN77", // Unique Entity ID
-    cage: "25AR3", // CAGE code
-    duns: "",
-    samStatus: "Registered in SAM.gov", // or "Registration in progress"
-    businessType: "Small Business", // e.g. "SDVOSB", "8(a)", "WOSB", "MBE"
-  },
-
-  // TODO: replace with the NAICS codes you actually bid under.
-  naics: [
-    { code: "561210", label: "Facilities Support Services" },
-    { code: "561720", label: "Janitorial Services" },
-    { code: "561730", label: "Landscaping Services" },
-    { code: "561110", label: "Office Administrative Services" },
-    { code: "561790", label: "Other Services to Buildings and Dwellings" },
-    { code: "541611", label: "Administrative Management & General Management Consulting Services" },
-  ],
-
   services: [
     {
+      title: "IT Services & Systems Integration",
+      body: "IT support, systems administration, network services and technology implementation.",
+      icon: "network",
+    },
+    {
+      title: "Cloud & Infrastructure Services",
+      body: "Cloud operations, data center support, infrastructure management and system monitoring.",
+      icon: "servers",
+    },
+    {
+      title: "Cybersecurity & Compliance",
+      body: "Security assessments, vulnerability management, access controls and compliance support.",
+      icon: "lock",
+    },
+    {
+      title: "Software Development & Automation",
+      body: "Software development, application integration, scripting and workflow automation.",
+      icon: "code",
+    },
+    {
       title: "Program & Project Management",
-      body: "Scope definition, scheduling, risk tracking, and reporting that keeps deliverables measurable and audit-ready from kickoff through closeout.",
+      body: "Project planning, coordination, risk management and reporting.",
+      icon: "schedule",
     },
     {
-      title: "Operations & Logistics Support",
-      body: "Day-to-day operational support, resource coordination, and process documentation that keeps multi-site work running without gaps.",
-    },
-    {
-      title: "Facilities & Field Services",
-      body: "Coordinated on-site services with credentialed personnel, clear safety practice, and documented completion for every task order.",
-    },
-    {
-      title: "Staffing & Workforce Solutions",
-      body: "Vetted personnel matched to contract requirements, with onboarding, compliance tracking, and continuity planning built in.",
-    },
-    {
-      title: "Compliance & Reporting",
-      body: "Documentation, quality control, and reporting aligned to contract terms so performance is verifiable at every review.",
-    },
-    {
-      title: "Procurement Support",
-      body: "Sourcing, vendor coordination, and delivery tracking that protects schedule and cost baselines on complex orders.",
+      title: "Professional & Operational Services",
+      body: "Technical consulting, operational support, procurement and administrative services.",
+      icon: "advisory",
     },
   ],
 
-  differentiators: [
-    "Single accountable point of contact for every contract",
-    "Documented processes and reporting from day one",
-    "Responsive, right-sized team with no layers of hand-off",
-    "Compliance and safety treated as deliverables, not afterthoughts",
+  // Home page, "Our Approach"
+  approach: [
+    {
+      title: "Clear communication",
+      body: "One point of contact and regular status updates.",
+    },
+    {
+      title: "Structured execution",
+      body: "Scope, schedule and acceptance criteria agreed in writing before work starts.",
+    },
+    {
+      title: "Security",
+      body: "Access and data handling requirements considered at every stage of the work.",
+    },
+    {
+      title: "Documentation",
+      body: "Decisions, changes and completed work recorded as they happen.",
+    },
   ],
 
-  // About page copy, from the company profile document.
+  // Capabilities page, "Government contracting & teaming"
+  teaming: [
+    {
+      title: "Direct contracting",
+      body: "Government agencies and commercial organizations can contract with us directly for IT and professional services.",
+    },
+    {
+      title: "Subcontracting",
+      body: "Prime contractors can bring us in to support a defined part of a larger scope of work.",
+    },
+    {
+      title: "Teaming arrangements",
+      body: "Industry partners can approach us about pursuing an opportunity together, with roles and responsibilities agreed in writing.",
+    },
+  ],
+
   about: {
-    competencies: [
-      {
-        title: "Facilities Support & Field Services",
-        body: "General facility maintenance and on-site support delivered through credentialed, vetted personnel and partners, with task-order completion documented.",
-      },
-      {
-        title: "Janitorial & Custodial Services",
-        body: "Recurring and one-time cleaning for offices, public buildings, and multi-site facilities.",
-      },
-      {
-        title: "Grounds & Landscaping",
-        body: "Mowing, grounds maintenance, and seasonal site care.",
-      },
-      {
-        title: "Specialty Building Services",
-        body: "Pressure washing, window cleaning, and other interior and exterior building services.",
-      },
-      {
-        title: "Administrative & Office Support",
-        body: "Front-office, clerical, records, and administrative support staffed to contract requirements.",
-      },
-      {
-        title: "Program Management & Reporting",
-        body: "Scope, scheduling, quality control, and contract-aligned reporting from kickoff to closeout.",
-      },
+    intro:
+      "Technology and professional services for government and commercial organizations.",
+    paragraphs: [
+      "Norcrest Group LLC is a technology and professional services company focused on supporting government and commercial organizations. Our capabilities include information technology, cloud infrastructure, cybersecurity, software development, systems integration and operational support.",
+      "We welcome opportunities to work with government agencies, prime contractors and industry partners through direct contracting, subcontracting and teaming arrangements. Our approach emphasizes accountability, security, quality and reliable service delivery.",
     ],
     differentiators: [
       "One accountable point of contact from award through closeout",
       "Written scope, schedule, and acceptance criteria before work starts",
-      "Documented processes and fixed-cadence reporting from day one",
+      "Documented processes and regular reporting from day one",
       "Right-sized team with no layers of hand-off",
-      "Compliance and safety treated as deliverables, not afterthoughts",
+      "Security and compliance treated as deliverables, not afterthoughts",
     ],
   },
 } as const;

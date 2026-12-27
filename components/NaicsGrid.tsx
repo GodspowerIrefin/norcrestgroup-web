@@ -1,19 +1,19 @@
 import Reveal from "./Reveal";
-import { site } from "@/lib/site";
+import { naics } from "@/lib/naics";
 
 /**
  * NAICS codes in two columns, filled column-first. Paired rows share a
  * height, so both columns start and end level even when a label wraps.
  */
 export default function NaicsGrid({ className = "" }: { className?: string }) {
-  const half = Math.ceil(site.naics.length / 2);
+  const half = Math.ceil(naics.length / 2);
 
   return (
     <div
       className={`grid border-t border-rule lg:grid-flow-col lg:grid-cols-2 ${className}`}
       style={{ gridTemplateRows: `repeat(${half}, auto)` }}
     >
-      {site.naics.map((n, i) => (
+      {naics.map((n, i) => (
         <Reveal
           key={n.code}
           delay={(i % half) * 0.08}

@@ -3,11 +3,8 @@ import Reveal from "@/components/Reveal";
 import Photo from "@/components/Photo";
 import Icon from "@/components/Icon";
 import NaicsGrid from "@/components/NaicsGrid";
-import { BridgeLines, ContourLines, MarkLines } from "@/components/Backdrop";
+import { NetworkLines, ContourLines, MarkLines } from "@/components/Backdrop";
 import { site } from "@/lib/site";
-
-// glyph per service line, in the order of site.services
-const SERVICE_ICONS = ["advisory", "procurement", "civil", "incountry", "tender", "customs"];
 
 export default function Home() {
   return (
@@ -17,20 +14,20 @@ export default function Home() {
         <div className="absolute inset-0 overflow-hidden bg-panel">
           {/* eslint-disable-next-line @next/next/no-img-element -- full-bleed hero, art-directed crop */}
           <img
-            src="/media/hero.jpg"
-            alt="High-voltage transmission towers at dusk"
+            src="/media/data-center.jpg"
+            alt="Network racks with structured cabling and status lights"
             className="photo-treat h-full w-full object-cover"
           />
-          <div className="absolute inset-0 bg-black/55" />
+          <div className="absolute inset-0 bg-black/70" />
         </div>
 
         <div className="relative z-10 mx-auto w-full max-w-[88rem] px-6 pb-16 lg:px-12 lg:pb-20">
           <p className="text-[11px] uppercase tracking-[0.12em] text-fg/70">
-            {site.registrations.businessType}
+            {site.eyebrow}
           </p>
           {/* sized by the smaller of width and height so short laptop screens don't overflow */}
           <h1 className="mt-6 max-w-5xl font-head text-[length:clamp(2.75rem,min(6vw,8svh),6.25rem)] leading-[1.04] tracking-[-0.02em]">
-            {site.tagline}
+            {site.headline}
           </h1>
           <p className="mt-8 max-w-xl text-base leading-relaxed text-fg/80">
             {site.description}
@@ -40,7 +37,7 @@ export default function Home() {
               href="/contact"
               className="bg-fg px-8 py-4 text-xs uppercase tracking-[0.12em] text-canvas transition-colors hover:bg-fg/85"
             >
-              Request Our Capability Statement
+              Request Capability Statement
             </Link>
             <Link href="/capabilities" className="cta-link text-sm">
               View Capabilities <span className="arrow">→</span>
@@ -51,17 +48,17 @@ export default function Home() {
 
       {/* ========== SERVICES ========== */}
       <section className="sec-light relative isolate overflow-hidden py-15">
-        <BridgeLines className="pointer-events-none absolute right-0 bottom-0 -z-10 w-[72%] max-w-4xl opacity-[0.07]" />
+        <NetworkLines className="pointer-events-none absolute right-0 bottom-0 -z-10 w-[72%] max-w-4xl opacity-[0.07]" />
         <div className="mx-auto max-w-[88rem] px-6 lg:px-12">
           <Reveal>
             <h2 className="max-w-3xl font-head text-4xl leading-[1.08] tracking-[-0.02em] md:text-5xl lg:text-6xl">
-              What we deliver
+              Core capabilities
             </h2>
           </Reveal>
           <Reveal delay={0.08}>
             <p className="mt-10 max-w-2xl text-base leading-relaxed text-fg/80">
-              Core service lines we bid and perform under. Each is scoped,
-              documented, and reported against the contract terms.
+              Information technology and professional services for government
+              agencies, prime contractors, and commercial organizations.
             </p>
           </Reveal>
 
@@ -73,7 +70,7 @@ export default function Home() {
                     {String(i + 1).padStart(2, "0")}
                   </p>
                   <h3 className="flex items-start gap-4 font-head text-2xl tracking-[-0.02em] md:col-span-5 lg:text-3xl">
-                    <Icon name={SERVICE_ICONS[i]} className="mt-1 h-7 w-7 shrink-0 text-mut" />
+                    <Icon name={service.icon} className="mt-1 h-7 w-7 shrink-0 text-mut" />
                     {service.title}
                   </h3>
                   <p className="text-sm leading-relaxed text-fg/70 md:col-span-5 md:col-start-8">
@@ -90,22 +87,22 @@ export default function Home() {
             <Reveal className="md:px-8">
               <Photo
                 ratio="4/5"
-                src="/media/site-crew.jpg"
-                caption="Site walk on a reinforced slab pour, supervision team in hi-vis"
+                src="/media/network-panel.jpg"
+                caption="Numbered network patch panel with connected cables"
               />
             </Reveal>
             <Reveal delay={0.08} className="max-md:mt-8 md:px-8">
               <Photo
                 ratio="4/5"
-                src="/media/warehouse.jpg"
-                caption="Racked distribution warehouse with picking bins"
+                src="/media/servers.jpg"
+                caption="Rack-mounted server hardware with power and network cabling"
               />
             </Reveal>
             <Reveal delay={0.16} className="max-md:mt-8 md:px-8">
               <Photo
                 ratio="4/5"
-                src="/media/port.jpg"
-                caption="Container terminal from above — gantry cranes and stacked cargo"
+                src="/media/code.jpg"
+                caption="Source code open in an editor"
               />
             </Reveal>
           </div>
@@ -125,29 +122,32 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ========== DIFFERENTIATORS ========== */}
+      {/* ========== OUR APPROACH ========== */}
       <section className="sec-light py-15">
         <div className="mx-auto max-w-[88rem] px-6 lg:px-12">
           <div className="grid gap-16 lg:grid-cols-[2fr_3fr]">
             <div>
               <Reveal>
                 <h2 className="font-head text-4xl leading-[1.08] tracking-[-0.02em] md:text-5xl">
-                  Why clients award us work
+                  Our Approach
                 </h2>
               </Reveal>
               <Reveal delay={0.08}>
                 <p className="mt-10 max-w-lg text-base leading-relaxed text-fg/80">
-                  Contracts are won on confidence. These are the commitments we
-                  hold ourselves to on every engagement.
+                  How we plan, run and document work for government and
+                  commercial clients.
                 </p>
               </Reveal>
             </div>
             <ul className="lg:border-l lg:border-rule lg:pl-16">
-              {site.differentiators.map((d, i) => (
-                <Reveal key={d} as="li" delay={i * 0.08}>
-                  <div className="flex items-start gap-4 border-b border-rule py-6 first:pt-0">
+              {site.approach.map((a, i) => (
+                <Reveal key={a.title} as="li" delay={i * 0.08}>
+                  <div className="flex items-start gap-4 border-b border-rule py-6">
                     <Icon name="check" className="mt-1 h-5 w-5 shrink-0 text-accent" />
-                    <span className="text-lg leading-relaxed">{d}</span>
+                    <div>
+                      <h3 className="text-lg leading-relaxed">{a.title}</h3>
+                      <p className="mt-1 text-sm leading-relaxed text-fg/70">{a.body}</p>
+                    </div>
                   </div>
                 </Reveal>
               ))}
@@ -163,7 +163,7 @@ export default function Home() {
           <div>
             <Reveal>
               <h2 className="max-w-3xl font-head text-4xl leading-[1.08] tracking-[-0.02em] md:text-5xl lg:text-6xl">
-                Have a solicitation or scope of work?
+                Have a solicitation, scope of work or teaming opportunity?
               </h2>
             </Reveal>
             <Reveal delay={0.08}>

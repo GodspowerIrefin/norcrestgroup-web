@@ -1,5 +1,5 @@
 /**
- * Faint engineering-drawing line work used as section backgrounds.
+ * Faint technical-drawing line work used as section backgrounds.
  * All stroke currentColor so they adapt to dark and off-white bands;
  * parents set position, size, and a low opacity.
  */
@@ -28,18 +28,18 @@ function Frame({
   );
 }
 
-/** Suspension bridge elevation with dimension marks. */
-export function BridgeLines({ className }: { className?: string }) {
+/** Network topology: core switch, distribution row, and rack elevations. */
+export function NetworkLines({ className }: { className?: string }) {
   return (
     <Frame viewBox="0 0 900 420" className={className}>
-      <path d="M0 300h900" strokeWidth="1.5" />
-      <path d="M240 300V120M660 300V120" strokeWidth="1.5" />
-      <path d="M230 118h20M650 118h20" />
-      <path d="M0 190q120 116 240 -68M240 122q210 260 420 0M660 122q120 184 240 68" />
-      <path d="M120 258v42M180 276v24M300 224v76M360 260v40M450 282v18M540 260v40M600 224v76M720 258v42M780 276v24" strokeWidth="0.75" />
-      <path d="M240 90v-18h420v18M450 72v-14" strokeWidth="0.75" />
-      <path d="M446 300l4 -8 4 8" strokeWidth="0.75" />
-      <path d="M0 340h900" strokeWidth="0.5" strokeDasharray="2 10" />
+      <path d="M400 30h100v40h-100zM415 50h10M435 50h10M455 50h30" strokeWidth="1.5" />
+      <path d="M450 70v40M150 110h600M150 110v30M450 110v30M750 110v30" />
+      <path d="M100 140h100v30h-100zM400 140h100v30h-100zM700 140h100v30h-100z" strokeWidth="1.25" />
+      <path d="M150 170v50M450 170v50M750 170v50" />
+      <path d="M90 220h120v160h-120zM390 220h120v160h-120zM690 220h120v160h-120z" strokeWidth="1.5" />
+      <path d="M90 252h120M90 284h120M90 316h120M90 348h120M390 252h120M390 284h120M390 316h120M390 348h120M690 252h120M690 284h120M690 316h120M690 348h120" strokeWidth="0.75" />
+      <path d="M210 155h190M500 155h200" strokeWidth="0.75" strokeDasharray="4 8" />
+      <path d="M0 380h900" strokeWidth="0.5" strokeDasharray="2 10" />
     </Frame>
   );
 }
