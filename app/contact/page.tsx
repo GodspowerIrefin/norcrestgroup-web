@@ -6,7 +6,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: `Contact ${site.name} about a solicitation, scope of work, or teaming opportunity.`,
+  description: `Contact ${site.name} to request a capability statement or discuss a solicitation, scope of work, or teaming opportunity.`,
 };
 
 export default function ContactPage() {
@@ -17,7 +17,7 @@ export default function ContactPage() {
       <PageHeader
         eyebrow="Contact"
         title="Send us your scope of work"
-        intro="Share a solicitation, statement of work, or teaming opportunity and we'll respond with our fit, availability, and capability statement."
+        intro="Request our capability statement, or share a solicitation, statement of work, or teaming opportunity and we'll respond with our fit and availability."
       />
 
       <section className="py-15">

@@ -19,7 +19,7 @@ const interTight = Inter_Tight({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} — ${site.tagline}`,
+    default: `${site.name} — ${site.headline}`,
     template: `%s — ${site.name}`,
   },
   description: site.description,

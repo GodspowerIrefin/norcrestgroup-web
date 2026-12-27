@@ -23,11 +23,11 @@ export default function Footer() {
               </span>
             </div>
             <p className="mt-8 max-w-md text-sm leading-relaxed text-fg/70">
-              {site.description}
+              {site.footerTagline}
             </p>
           </div>
 
-          <div className="grid gap-12 sm:grid-cols-2 lg:border-l lg:border-rule lg:pl-16">
+          <div className="grid gap-12 sm:grid-cols-[1fr_auto] lg:border-l lg:border-rule lg:pl-16">
             <div>
               <h3 className="text-[11px] uppercase tracking-[0.12em] text-mut">
                 Company

@@ -7,7 +7,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About",
-  description: `About ${site.name} — how we work and what we hold ourselves to.`,
+  description: site.about.paragraphs[0],
 };
 
 const h2 = "font-head text-4xl leading-[1.08] tracking-[-0.02em] md:text-5xl";
@@ -17,45 +17,29 @@ export default function AboutPage() {
 
   return (
     <>
-      <PageHeader eyebrow="About" title={site.name} intro={site.tagline} />
+      <PageHeader eyebrow="About" title={site.name} intro={about.intro} />
 
-      {/* ========== OUR APPROACH ========== */}
+      {/* ========== ABOUT US ========== */}
       <section className="sec-light py-15">
         <div className="mx-auto max-w-[88rem] px-6 lg:px-12">
           <div className="grid gap-16 lg:grid-cols-[2fr_1fr]">
             <div>
               <Reveal>
-                <h2 className={h2}>Our approach</h2>
+                <h2 className={h2}>About us</h2>
               </Reveal>
               <Reveal delay={0.08}>
                 <div className="mt-12 max-w-2xl space-y-6 text-base leading-relaxed text-fg/80">
-                  <p>
-                    {site.name} was formed to serve clients who need work done
-                    to specification, documented as it happens, and delivered
-                    without surprises. We take on scopes we can staff properly
-                    and decline the ones we can&apos;t which is why our
-                    performance record stands up to review.
-                  </p>
-                  <p>
-                    Every engagement starts with a written understanding of
-                    scope, schedule, and acceptance criteria. From there we
-                    report on a fixed cadence, escalate early, and keep a clean
-                    paper trail so nothing about our performance has to be
-                    reconstructed later.
-                  </p>
-                  <p>
-                    We work with federal, state, and municipal agencies as well
-                    as commercial prime contractors, and we are equally
-                    comfortable as a prime or a subcontractor on a larger team.
-                  </p>
+                  {about.paragraphs.map((p) => (
+                    <p key={p}>{p}</p>
+                  ))}
                 </div>
               </Reveal>
             </div>
             <Reveal delay={0.16} className="lg:border-l lg:border-rule lg:pl-16">
               <Photo
                 ratio="4/5"
-                src="/media/drafting.jpg"
-                caption="Markups on a construction drawing at the plan table"
+                src="/media/server-room.jpg"
+                caption="Technician with a laptop beside a glass-walled server room"
               />
             </Reveal>
           </div>
@@ -69,7 +53,7 @@ export default function AboutPage() {
             <h2 className={h2}>Core Competencies</h2>
           </Reveal>
           <div className="mt-16">
-            {about.competencies.map((c, i) => (
+            {site.services.map((c, i) => (
               <Reveal key={c.title} delay={(i % 3) * 0.08}>
                 <div className="grid gap-4 border-t border-rule py-10 md:grid-cols-12 md:gap-8">
                   <p className="text-sm text-mut md:col-span-1">
